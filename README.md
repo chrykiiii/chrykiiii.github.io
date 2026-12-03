@@ -9,10 +9,6 @@
 
 <body>
 
-    <h1>
-        Alla scoperta del Giappone
-    </h1>
-
     <h2>
         Un paese ricco di storia e tradizioni
     </h2>
