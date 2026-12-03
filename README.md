@@ -150,17 +150,15 @@
         background-color: white;
         border: solid 3px rgb(156, 156, 156);
         border-radius: 15px;
-        text-align: center;
-        width: 80%;
+        text-align: center:
         padding: 10px;
         margin: 0 auto;
         box-shadow: 3px 5px 12px rgb(150, 150, 150);
     }
     ul,ol{
-         background-color: white;
+        background-color: white;
         border: solid 3px rgb(156, 156, 156);
         border-radius: 15px;
-        width: 30%;
         padding: 25px 25px 25px 55px;
         margin: 0 auto;
         box-shadow: 3px 5px 12px rgb(150, 150, 150);
